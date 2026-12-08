@@ -104,6 +104,7 @@ sendgrid==6.12.5
 six==1.17.0
 soupsieve==2.9
 SQLAlchemy==2.0.52
+sqlmodel
 stack-data==0.6.3
 starlette==1.6.0
 terminado==0.18.1
@@ -122,3 +123,4 @@ webencodings==0.5.1
 websocket-client==1.9.0
 Werkzeug==3.1.8
 widgetsnbextension==4.0.15
+
